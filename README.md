@@ -72,6 +72,6 @@
 
 *⭐️ Data Science · AI/ML — always learning, always building.* 💠
 
-<sub>Design inspired by <a href="https://github.com/herit007">herit007</a></sub>
+
 
 </div>
